@@ -62,3 +62,4 @@ Adopt one habit from day one: cut before you boost. Set the mid peaking band to 
 Waves and V EQ 3 are trademarks of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior depends on the installed version and host application.
 
 <!-- m:e4be5c80fa -->
+
